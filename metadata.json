@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne",
+  "description": "An intimate dark-mode personal journal for distraction-free writing, mood tracking, and AI reflection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

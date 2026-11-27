@@ -1,0 +1,262 @@
+---
+name: Obsidian Journal
+colors:
+  surface: '#141218'
+  surface-dim: '#141218'
+  surface-bright: '#3b383f'
+  surface-container-lowest: '#0f0d13'
+  surface-container-low: '#1d1b21'
+  surface-container: '#211f25'
+  surface-container-high: '#2b292f'
+  surface-container-highest: '#36343a'
+  on-surface: '#e7e0e9'
+  on-surface-variant: '#cac4d0'
+  inverse-surface: '#e7e0e9'
+  inverse-on-surface: '#322f36'
+  outline: '#948f9a'
+  outline-variant: '#49454f'
+  surface-tint: '#d0bcff'
+  primary: '#e9ddff'
+  on-primary: '#37265e'
+  primary-container: '#d0bcff'
+  on-primary-container: '#594983'
+  inverse-primary: '#665590'
+  secondary: '#ccc2dc'
+  on-secondary: '#332d41'
+  secondary-container: '#4a4359'
+  on-secondary-container: '#bab1ca'
+  tertiary: '#ffd9e3'
+  on-tertiary: '#492532'
+  tertiary-container: '#efb8c8'
+  on-tertiary-container: '#704654'
+  error: '#ffb4ab'
+  on-error: '#690005'
+  error-container: '#93000a'
+  on-error-container: '#ffdad6'
+  primary-fixed: '#e9ddff'
+  primary-fixed-dim: '#d0bcff'
+  on-primary-fixed: '#210f48'
+  on-primary-fixed-variant: '#4d3d76'
+  secondary-fixed: '#e9def9'
+  secondary-fixed-dim: '#ccc2dc'
+  on-secondary-fixed: '#1e182b'
+  on-secondary-fixed-variant: '#4a4359'
+  tertiary-fixed: '#ffd9e3'
+  tertiary-fixed-dim: '#efb8c8'
+  on-tertiary-fixed: '#31111d'
+  on-tertiary-fixed-variant: '#633b48'
+  background: '#141218'
+  on-background: '#e7e0e9'
+  surface-variant: '#36343a'
+typography:
+  display-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 57px
+    fontWeight: '400'
+    lineHeight: 64px
+    letterSpacing: -0.25px
+  display-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 45px
+    fontWeight: '400'
+    lineHeight: 52px
+  headline-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 32px
+    fontWeight: '600'
+    lineHeight: 40px
+  headline-lg-mobile:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 26px
+    fontWeight: '600'
+    lineHeight: 32px
+  headline-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 28px
+    fontWeight: '600'
+    lineHeight: 36px
+  headline-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+  title-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 22px
+    fontWeight: '500'
+    lineHeight: 28px
+  title-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 16px
+    fontWeight: '600'
+    lineHeight: 24px
+    letterSpacing: 0.15px
+  title-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 14px
+    fontWeight: '500'
+    lineHeight: 20px
+    letterSpacing: 0.1px
+  body-lg:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 26px
+    letterSpacing: 0.4px
+  body-md:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 22px
+    letterSpacing: 0.25px
+  body-sm:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 16px
+    letterSpacing: 0.4px
+  label-lg:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '500'
+    lineHeight: 20px
+    letterSpacing: 0.1px
+  label-md:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '500'
+    lineHeight: 16px
+    letterSpacing: 0.5px
+  label-sm:
+    fontFamily: Inter
+    fontSize: 11px
+    fontWeight: '500'
+    lineHeight: 16px
+    letterSpacing: 0.5px
+rounded:
+  sm: 0.5rem
+  DEFAULT: 1rem
+  md: 1.5rem
+  lg: 2rem
+  xl: 3rem
+  full: 9999px
+spacing:
+  gutter: 1rem
+  gutter-md: 1.5rem
+  margin: 1rem
+  margin-md: 2rem
+  margin-lg: 4rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2rem
+  space-2xl: 3rem
+---
+
+## Brand & Style
+
+This design system delivers an intimate, distraction-free digital sanctuary for personal writing, self-reflection, and archival memory. Drawing directly from the core philosophy of Material Design 3 (Material You), it embraces expressive tonal color, ambient lighting, and fluid responsive shapes tailored specifically for high-comfort night journaling.
+
+The aesthetic fuses modern Material Design ergonomics with a meditative dark-mode ethos. Interfaces recede gently behind thoughts, utilizing stepped charcoal and obsidian luminance levels rather than harsh contrast or heavy borders. The emotional tone is calming, deeply personal, and psychologically grounding—designed to reduce retinal strain during late-night entry writing while elevating typography to the level of classic editorial literature.
+
+## Colors
+
+The color system strictly models Material Design 3 tonal palettes for dark mode, using luminous tinted pastels against a structured obsidian core.
+
+### Surface Tones & Scaffolding
+- **Surface & Surface Dim:** `#141218` (Base canvas color for viewport and non-elevated views)
+- **Surface Bright:** `#3b383e` (Used for peak highlights and prominent active accents)
+- **Surface Container Lowest:** `#0f0d13` (Recessed canvas, text editing backgrounds, and sunken drawers)
+- **Surface Container Low:** `#1d1b20` (Secondary cards, nested list sections)
+- **Surface Container:** `#211f26` (Default resting card surfaces, dialog bases, menus)
+- **Surface Container High:** `#2b2930` (Elevated cards, floating search/app bars)
+- **Surface Container Highest:** `#36343b` (Hover states, elevated modals, active chips)
+
+### Key Accents & Roles
+- **Primary (`#d0bcff`)**: Vibrant lavender purple. Primary actions, fab buttons, key focus indicators. Text on primary takes `#381e72`.
+- **Primary Container (`#4f378b`)**: Tonal action containers, active navigation rail/bar indicators. Paired with `#eaddff` foreground text/icons.
+- **Secondary (`#ccc2dc`) & Container (`#4a4458`)**: Neutral-cool accents for filter chips, tags, and category metadata.
+- **Tertiary (`#efb8c8`) & Container (`#633b48`)**: Warm rose tone reserved for emotional states, mood tracking tags, bookmarking, and expressive highlights.
+- **Content Contrast & Outlines**: Text utilizes `#e6e1e5` (`on-surface`) for high emphasis and `#cac4d0` (`on-surface-variant`) for timestamps and secondary prose. Subtle structural boundaries utilize `outline` (`#938f99`) and `outline-variant` (`#49454f`).
+
+## Typography
+
+The typographic hierarchy blends the geometric, humanistic warmth of **Plus Jakarta Sans** for titles, headings, and emotional anchors with the rigorous legibility and neutral clarity of **Inter** for sustained reading and entry composing.
+
+- **Headlines & Displays (`Plus Jakarta Sans`):** Characterized by open counters and balanced curves. Headings provide immediate spatial grounding without feeling imposing.
+- **Body & Entries (`Inter`):** Engineered with an open x-height and ample line height (`26px` on `body-lg`) to foster deep readability during multi-paragraph entries. Letter spacing is slightly loosened to maintain clarity across dark OLED backgrounds.
+- **Labels & Overlines (`Inter`):** Tightly controlled medium-weight labels manage timestamps, chip labels, character counts, and navigation indicators.
+
+## Layout & Spacing
+
+This design system uses an adaptive fluid grid structured around the standard 8dp spatial rhythm (supported by 4dp micro-steps).
+
+### Responsive Breakpoints & Grids
+- **Compact (Mobile: < 600dp):** 4-column fluid grid with `margin: 1rem` (`16px`) and `gutter: 1rem` (`16px`). Navigation is anchored via an M3 Bottom App Bar or Navigation Bar.
+- **Medium (Tablet/Foldable: 600dp – 839dp):** 8-column fluid grid with `margin-md: 2rem` (`32px`) and `gutter-md: 1.5rem` (`24px`). Transition from bottom navigation to an M3 Navigation Rail.
+- **Expanded (Desktop/Web: ≥ 840dp):** 12-column grid capped at a maximum readability width of `1280px` centered with `margin-lg: 4rem` (`64px`). Long-form journal writing fields are restricted to a max-width of `720px` to maintain an optimal 65–75 characters per line.
+
+### Spacing Tokens
+- `space-xs` (4px): Icon-to-text gaps, badge insets, micro-padding.
+- `space-sm` (8px): Dense list padding, chip gaps, metadata separation.
+- `space-md` (16px): Card internal padding, form input spacing, standard component margins.
+- `space-lg` (24px): Inter-card gap, dialog inner padding, stack spacing.
+- `space-xl` (32px): Section breaks, calendar-to-entry transitions.
+- `space-2xl` (48px): Hero journal headers and expansive canvas dividers.
+
+## Elevation & Depth
+
+Consistent with Material 3 dark theme specifications, elevation is communicated predominantly through **Tonal Surface Stepping** rather than harsh drop shadows. In dark mode, cast shadows disappear against deep obsidian; instead, surfaces brighten as their virtual elevation rises.
+
+### Elevation Hierarchy
+- **Level 0 (Base / Canvas):** `surface` (`#141218`) or `surface-container-lowest` (`#0f0d13`). Flat un-elevated writing paper and canvas views.
+- **Level 1 (Resting Cards & Feeds):** `surface-container-low` (`#1d1b20`). Subtle visual grouping for journal timeline cards and search fields.
+- **Level 2 (Active Cards & Floating Bars):** `surface-container` (`#211f26`) paired with an ambient tinted shadow (`0 2px 8px -1px rgba(0, 0, 0, 0.45)`). Used for interactive elements and list items.
+- **Level 3 (Floating Action Button & Dropdowns):** `surface-container-high` (`#2b2930`) with an ambient shadow (`0 4px 16px -2px rgba(0, 0, 0, 0.55)`). Used for the primary compose FAB and navigation menus.
+- **Level 4 (Dialogs & Prompts):** `surface-container-highest` (`#36343b`) with a spread shadow (`0 8px 24px -4px rgba(0, 0, 0, 0.65)`).
+- **Level 5 (Modals & Bottom Sheets):** `surface-container-highest` with subtle top hairline border (`outline-variant` at 50% opacity, `1px solid rgba(73, 69, 79, 0.5)`).
+
+Shadows, when used, carry a cold black tint and high diffusion blur to prevent harsh outlines.
+
+## Shapes
+
+The design system implements Material Design 3's expressive roundedness (`roundedness: 3`, pill-shaped paradigm). High corner radii soften interface edges, fostering a friendly, reflective experience.
+
+### Radius Token Mapping
+- **Full Pill (`9999px`):** Primary buttons, Floating Action Buttons (FAB), search capsules, mood selector tags, filter chips.
+- **Extra Large (`rounded-xl` / `24px - 28px`):** Modal dialogs, bottom sheets, rich journal media cards, calendar day-sheet expansions.
+- **Large (`rounded-lg` / `16px`):** Timeline journal cards, text entry field containers, multi-media attachment previews.
+- **Medium (`12px`):** Dropdown menus, tooltips, nested sub-cards.
+- **Small (`8px`):** Checkboxes, segmented button segments, subtle thumbnail corner rounding.
+
+## Components
+
+### Buttons & FAB
+- **Filled Button:** Pill shape (`9999px`), background `primary` (`#d0bcff`), foreground `on-primary` (`#381e72`), label `label-lg`. Hover/press reveals an overlay of `on-primary` at 8% and 12% opacity.
+- **Tonal Button:** Pill shape, background `secondary-container` (`#4a4458`), text `on-secondary-container` (`#e8def8`).
+- **Floating Action Button (FAB):** 56x56dp container with 16dp rounded corners (or extended pill for "New Entry"), colored `primary-container` (`#4f378b`) with icon/text in `on-primary-container` (`#eaddff`), sitting at Level 3 elevation.
+
+### Chips & Filters
+- Height of 32dp, pill-shaped.
+- **Filter Chip (Unselected):** Border `1px solid #49454f` (`outline-variant`), background transparent or `surface`, text `on-surface-variant` (`#cac4d0`).
+- **Filter / Mood Chip (Selected):** Background `secondary-container` (`#4a4458`), text `on-secondary-container` (`#e8def8`), borderless with an optional leading check icon.
+- **Mood Badges:** Specially assigned using `tertiary-container` (`#633b48`) with `on-tertiary-container` (`#ffd8e4`) for heartfelt and gratitude tags.
+
+### Cards & Journal Feed Items
+- **Card Base:** `surface-container` (`#211f26`) with `16px` radius (`rounded-lg`). Zero border in resting state, relying on contrast against `surface` (`#141218`).
+- **Content Structure:** Top meta row (`title-sm` date in `on-surface-variant`), followed by entry title (`title-lg` in `on-surface`), body excerpt (`body-md` in `on-surface-variant`, max 3 lines), and bottom pill tags.
+- **State Changes:** Hover triggers transition to `surface-container-high` (`#2b2930`) with an animated elevation lift.
+
+### Input Fields & Editor Surface
+- **Text Fields:** Filled variant featuring `surface-container-highest` (`#36343b`) container with a bottom border indicator of `outline` (`#938f99`), transitioning to a 2px `primary` (`#d0bcff`) line on focus.
+- **Journal Canvas (Main Writing Area):** Pure minimalist distraction-free area. Seamless `surface-container-lowest` (`#0f0d13`) background with zero borders. Placeholder text in `outline` (`#938f99`), active writing in `on-surface` (`#e6e1e5`) using `body-lg` with `26px` line-height.
+
+### Checkboxes & Radio Buttons
+- 20x20dp target size inside a 40dp touch target.
+- **Unchecked:** `outline` (`#938f99`) border, 2px stroke, transparent fill.
+- **Checked:** Filled with `primary` (`#d0bcff`), checkmark icon in `on-primary` (`#381e72`).
+
+### Specialized Journal Components
+- **Mood Tracker Strip:** Horizontal scroll of pill-shaped containers with tonal icons (Joy, Calm, Reflective, Anxious) using alternating Primary and Tertiary containers.
+- **Streak & Calendar Ribbon:** Compact grid embedded in `surface-container-low` (`#1d1b20`), marked days highlighted with a glowing circle in `primary` (`#d0bcff`).

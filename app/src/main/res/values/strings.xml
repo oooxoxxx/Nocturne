@@ -1,0 +1,194 @@
+<resources>
+    <string name="app_name">Nocturne</string>
+    <string name="obsidian_writer_default">Night Writer</string>
+
+    <!-- Navigation -->
+    <string name="nav_journal">Journal</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_sanctuary">Archive</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_headline">Your private night sanctuary</string>
+    <string name="auth_subtitle">Step away from the noise. Capture late-night reflections, moods, and quiet memories in complete calm.</string>
+    <string name="auth_privacy_title">Private &amp; synced to your account</string>
+    <string name="auth_privacy_body">Your journal entries are isolated to your Google account and preserved across devices.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_continue_without_login">Continue without signing in</string>
+    <string name="auth_local_mode_hint">Entries stay private on this device</string>
+    <string name="auth_signing_in">Opening your journal…</string>
+    <string name="auth_checking_session">Restoring session…</string>
+    <string name="local_mode_badge">Device-Only Mode</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="greeting_late_night">Late night</string>
+    <string name="greeting_format">%1$s, %2$s</string>
+
+    <!-- Moods -->
+    <string name="mood_calm">Calm</string>
+    <string name="mood_reflective">Reflective</string>
+    <string name="mood_gratitude">Gratitude</string>
+    <string name="mood_joy">Joy</string>
+    <string name="mood_anxious">Anxious</string>
+
+    <!-- Journal Feed -->
+    <string name="search_entries_placeholder">Search entries, moods, or #tags…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_bookmarked">Bookmarked</string>
+    <string name="fab_new_entry">New Entry</string>
+    <string name="streak_one_day">1 day streak</string>
+    <string name="streak_many_days">%1$d day streak</string>
+    <string name="entries_one_archived">1 entry archived</string>
+    <string name="entries_many_archived">%1$d entries archived</string>
+    <string name="word_count_label">%1$d words</string>
+    <string name="empty_journal_title">Begin tonight\'s page</string>
+    <string name="empty_journal_subtitle">Write freely without judgment. Even three honest sentences are enough to anchor today.</string>
+    <string name="empty_filtered_title">No matching reflections</string>
+    <string name="empty_filtered_subtitle">Try clearing a mood, date, or keyword filter to reveal your archive.</string>
+    <string name="action_clear_filters">Clear filters</string>
+    <string name="action_start_writing">Write tonight\'s entry</string>
+    <string name="sync_error_title">Unable to sync your journal</string>
+
+    <!-- Calendar & Insights -->
+    <string name="calendar_eyebrow">RHYTHM &amp; MEMORY</string>
+    <string name="calendar_title">Calendar &amp; Insights</string>
+    <string name="calendar_entries_one">1 entry logged</string>
+    <string name="calendar_entries_many">%1$d entries logged</string>
+    <string name="action_write">Write</string>
+    <string name="empty_day_title">A quiet day on %1$s</string>
+    <string name="empty_day_body">No reflections were captured for this date yet. Tap Write to add a memory or retroactive note.</string>
+    <string name="insights_title">Emotional Landscape</string>
+    <string name="metric_current_streak">Current Streak</string>
+    <string name="metric_best_streak">Best Streak</string>
+    <string name="metric_total_words">Total Words</string>
+    <string name="streak_days_short">%1$dd</string>
+    <string name="weekday_sun">S</string>
+    <string name="weekday_mon">M</string>
+    <string name="weekday_tue">T</string>
+    <string name="weekday_wed">W</string>
+    <string name="weekday_thu">T</string>
+    <string name="weekday_fri">F</string>
+    <string name="weekday_sat">S</string>
+
+    <!-- Archive & Prompts -->
+    <string name="archive_eyebrow">QUIET GUIDANCE</string>
+    <string name="archive_title">Prompts &amp; Cherished Pages</string>
+    <string name="archive_prompts_section">Nightly Reflection Prompts</string>
+    <string name="archive_bookmarked_section">Bookmarked Reflections (%1$d)</string>
+    <string name="archive_empty_bookmarks_title">No bookmarked pages yet</string>
+    <string name="archive_empty_bookmarks_body">Tap the bookmark icon on any journal entry to keep meaningful reflections close at hand.</string>
+    <string name="action_write_from_prompt">Write from prompt</string>
+
+    <string name="prompt_cat_stillness">Evening Unwind</string>
+    <string name="prompt_text_stillness">What quiet moment today felt unexpectedly grounding, and what made it stay with you?</string>
+    <string name="prompt_cat_release">Release &amp; Rest</string>
+    <string name="prompt_text_release">What thought or weight are you carrying right now that you can gently set down before sleep?</string>
+    <string name="prompt_cat_gratitude">Gratitude</string>
+    <string name="prompt_text_gratitude">Name three small, ordinary details from today that you would miss if they vanished tomorrow.</string>
+    <string name="prompt_cat_clarity">Self-Reflection</string>
+    <string name="prompt_text_clarity">If tonight\'s version of you could advise tomorrow morning\'s version, what single truth would you leave behind?</string>
+    <string name="prompt_cat_spark">Light &amp; Joy</string>
+    <string name="prompt_text_spark">When did you feel most alive or genuinely at ease in your own skin today?</string>
+
+    <!-- Editor & Reader -->
+    <string name="editor_title_placeholder">Give this reflection a title…</string>
+    <string name="editor_body_placeholder">What is resting on your mind tonight?</string>
+    <string name="editor_tag_placeholder">Add tag (e.g. clarity)</string>
+    <string name="editor_mood_prompt">HOW ARE YOU ARRIVING?</string>
+    <string name="editor_tags_label">TAGS (%1$d/10)</string>
+    <string name="editor_word_char_count">%1$d words  •  %2$d chars</string>
+    <string name="detail_unavailable">This entry is no longer available.</string>
+    <string name="tag_night_walk">night-walk</string>
+    <string name="tag_gratitude">gratitude</string>
+    <string name="tag_clarity">clarity</string>
+    <string name="tag_rest">rest</string>
+    <string name="tag_dreams">dreams</string>
+    <string name="tag_focus">focus</string>
+    <string name="action_save">Save</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_welcome">Welcome</string>
+    <string name="action_close">Close</string>
+    <string name="delete_dialog_title">Delete this entry?</string>
+    <string name="delete_dialog_body">This reflection will be permanently removed from your journal archive.</string>
+
+    <!-- Settings & Profile -->
+    <string name="settings_eyebrow">SANCTUARY PREFERENCES</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_subtitle">Choose your preferred interface language</string>
+    <string name="lang_system">System Default</string>
+    <string name="lang_system_desc">Follow device language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_english_desc">English interface</string>
+    <string name="lang_zh_tw">繁體中文</string>
+    <string name="lang_zh_tw_desc">Traditional Chinese (台灣 / 繁體中文)</string>
+    <string name="settings_account_title">Account &amp; Storage</string>
+    <string name="settings_local_desc">Entries are stored privately on this device. Sign in with Google anytime to switch to cloud-synced journaling.</string>
+    <string name="settings_cloud_desc">Synced privately to your Google account across devices.</string>
+    <string name="settings_cadence_title">Evening reflection cadence</string>
+    <string name="settings_cadence_subtitle">Highlight daily streak prompt in your journal</string>
+    <string name="settings_stats_entries">Entries</string>
+    <string name="settings_stats_best_streak">Best Streak</string>
+    <string name="settings_ai_title">AI Summary &amp; Reflection</string>
+    <string name="settings_ai_subtitle">Generate periodic journal summaries, mood insights, and entry reflections</string>
+
+    <!-- AI Reflection & Summary -->
+    <string name="ai_review_eyebrow">AI REFLECTION</string>
+    <string name="ai_review_title">Journal Summary &amp; Review</string>
+    <string name="ai_review_subtitle">Synthesize recurring themes, emotional shifts, and takeaways across your entries.</string>
+    <string name="ai_scope_7d">Last 7 Days</string>
+    <string name="ai_scope_30d">Last 30 Days</string>
+    <string name="ai_scope_all">All Entries</string>
+    <string name="ai_generate_review">Generate Review</string>
+    <string name="ai_regenerate_review">Refresh Review</string>
+    <string name="ai_generating_review">Reflecting on your pages…</string>
+    <string name="ai_no_entries_in_scope">Write at least one entry in this period to generate an AI reflection.</string>
+    <string name="ai_based_on_entries">Based on %1$d entries</string>
+    <string name="ai_based_on_one_entry">Based on 1 entry</string>
+    <string name="ai_section_summary">Summary</string>
+    <string name="ai_section_emotional_pattern">Emotional Pattern</string>
+    <string name="ai_section_themes">Key Themes</string>
+    <string name="ai_section_looking_ahead">Looking Ahead</string>
+    <string name="ai_entry_reflection_title">AI Entry Reflection</string>
+    <string name="ai_entry_reflection_subtitle">Distill the core takeaway and a gentle follow-up question for this page.</string>
+    <string name="ai_entry_reflect_button">Summarize &amp; Reflect</string>
+    <string name="ai_entry_refresh_button">Reflect Again</string>
+    <string name="ai_entry_tone_label">Emotional Tone</string>
+    <string name="ai_entry_question_label">Reflective Question</string>
+    <string name="ai_error_timeout">AI reflection timed out. Please try again.</string>
+    <string name="ai_error_empty">AI returned an empty response. Please try again.</string>
+    <string name="ai_error_high_demand">AI service is temporarily busy due to high demand. Please try again in a moment.</string>
+    <string name="ai_error_generic">Unable to generate AI reflection right now.</string>
+
+    <!-- Feedback -->
+    <string name="feedback_title_required">Add a title before saving your reflection.</string>
+    <string name="feedback_title_too_long">Title must be 160 characters or fewer.</string>
+    <string name="feedback_content_required">Write a few thoughts before saving.</string>
+    <string name="feedback_content_too_long">Entry exceeds 20,000 characters.</string>
+    <string name="feedback_entry_saved">Entry saved to your journal.</string>
+    <string name="feedback_entry_updated">Changes saved.</string>
+    <string name="feedback_entry_deleted">Entry deleted.</string>
+    <string name="feedback_save_failed">Could not save entry.</string>
+    <string name="feedback_update_failed">Could not update entry.</string>
+    <string name="feedback_bookmark_failed">Unable to update bookmark.</string>
+    <string name="feedback_delete_failed">Unable to delete entry.</string>
+    <string name="feedback_pref_failed">Unable to update preference.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_sanctuary_illustration">Night journaling desk by a moonlit window</string>
+    <string name="cd_account_profile">Open account settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark_toggle">Toggle bookmark</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_add_tag">Add tag</string>
+    <string name="cd_delete_entry">Delete entry</string>
+    <string name="cd_remove_tag">Remove tag %1$s</string>
+</resources>

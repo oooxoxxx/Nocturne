@@ -1,0 +1,114 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile and journaling preferences.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the user."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name."
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Optional profile avatar URL."
+        },
+        "dailyReminderEnabled": {
+          "type": "boolean",
+          "description": "Whether evening journaling reminder preference is toggled on."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["userId", "displayName", "createdAt", "updatedAt"]
+    },
+    "JournalEntry": {
+      "title": "JournalEntry",
+      "description": "A personal journal entry authored by the user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "title": {
+          "type": "string",
+          "description": "Entry headline or title."
+        },
+        "content": {
+          "type": "string",
+          "description": "Long-form journal body text."
+        },
+        "mood": {
+          "type": "string",
+          "enum": ["JOY", "CALM", "REFLECTIVE", "GRATITUDE", "ANXIOUS"],
+          "description": "Emotional mood tag associated with the entry."
+        },
+        "tags": {
+          "type": "array",
+          "description": "Bounded list of up to 10 user tags."
+        },
+        "bookmarked": {
+          "type": "boolean",
+          "description": "Whether the entry is bookmarked."
+        },
+        "promptText": {
+          "type": "string",
+          "description": "Optional reflection prompt used to inspire the entry."
+        },
+        "entryDateKey": {
+          "type": "string",
+          "description": "ISO local date key YYYY-MM-DD for calendar grouping and streaks."
+        },
+        "wordCount": {
+          "type": "integer",
+          "description": "Computed word count of the entry body."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server creation timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "content",
+        "mood",
+        "tags",
+        "bookmarked",
+        "entryDateKey",
+        "wordCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and preferences document."
+    },
+    "/users/{userId}/entries/{entryId}": {
+      "schema": { "$ref": "#/entities/JournalEntry" },
+      "description": "User-owned personal journal entries."
+    }
+  }
+}

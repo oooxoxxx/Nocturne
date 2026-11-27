@@ -1,0 +1,194 @@
+<resources>
+    <string name="app_name">Nocturne</string>
+    <string name="obsidian_writer_default">夜寫者</string>
+
+    <!-- 導覽列 -->
+    <string name="nav_journal">日誌</string>
+    <string name="nav_calendar">月曆</string>
+    <string name="nav_sanctuary">典藏</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- 登入與歡迎頁 -->
+    <string name="auth_headline">專屬於你的夜間書寫靜謐空間</string>
+    <string name="auth_subtitle">遠離喧囂，在沉靜的夜色中安然記錄思緒、情緒與珍貴片刻。</string>
+    <string name="auth_privacy_title">私密保存並同步至你的帳號</string>
+    <string name="auth_privacy_body">你的日誌內容僅限個人 Google 帳號存取，並可跨裝置安全保存。</string>
+    <string name="auth_sign_in_google">使用 Google 帳號登入</string>
+    <string name="auth_continue_without_login">不登入直接開始使用</string>
+    <string name="auth_local_mode_hint">日誌將僅私密儲存在此裝置上</string>
+    <string name="auth_signing_in">正在開啟你的日誌…</string>
+    <string name="auth_checking_session">正在恢復登入狀態…</string>
+    <string name="local_mode_badge">僅本機儲存模式</string>
+
+    <!-- 問候語 -->
+    <string name="greeting_morning">早安</string>
+    <string name="greeting_afternoon">午安</string>
+    <string name="greeting_evening">晚安</string>
+    <string name="greeting_late_night">夜深了</string>
+    <string name="greeting_format">%1$s，%2$s</string>
+
+    <!-- 心情標籤 -->
+    <string name="mood_calm">平靜</string>
+    <string name="mood_reflective">沉思</string>
+    <string name="mood_gratitude">感恩</string>
+    <string name="mood_joy">喜悅</string>
+    <string name="mood_anxious">焦慮</string>
+
+    <!-- 日誌主頁 -->
+    <string name="search_entries_placeholder">搜尋日誌、心情或 #標籤…</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_bookmarked">已收藏</string>
+    <string name="fab_new_entry">新增日誌</string>
+    <string name="streak_one_day">連續書寫 1 天</string>
+    <string name="streak_many_days">連續書寫 %1$d 天</string>
+    <string name="entries_one_archived">已典藏 1 篇日誌</string>
+    <string name="entries_many_archived">已典藏 %1$d 篇日誌</string>
+    <string name="word_count_label">%1$d 字</string>
+    <string name="empty_journal_title">寫下今晚的第一頁</string>
+    <string name="empty_journal_subtitle">放下評斷，自由書寫。哪怕只是三句真誠的話，也足以安放今天。</string>
+    <string name="empty_filtered_title">找不到符合條件的日誌</string>
+    <string name="empty_filtered_subtitle">試著清除心情、日期或關鍵字篩選，以檢視全部日誌。</string>
+    <string name="action_clear_filters">清除篩選</string>
+    <string name="action_start_writing">寫下今晚的日誌</string>
+    <string name="sync_error_title">無法同步你的日誌</string>
+
+    <!-- 月曆與洞察 -->
+    <string name="calendar_eyebrow">節奏與記憶</string>
+    <string name="calendar_title">月曆與洞察</string>
+    <string name="calendar_entries_one">本日共 1 篇日誌</string>
+    <string name="calendar_entries_many">本日共 %1$d 篇日誌</string>
+    <string name="action_write">書寫</string>
+    <string name="empty_day_title">%1$s 是一段靜謐的日子</string>
+    <string name="empty_day_body">這天還沒有留下任何記錄。點擊「書寫」即可補記當天的思緒與片刻。</string>
+    <string name="insights_title">情緒風景</string>
+    <string name="metric_current_streak">目前連續</string>
+    <string name="metric_best_streak">最佳連續</string>
+    <string name="metric_total_words">累積字數</string>
+    <string name="streak_days_short">%1$d 天</string>
+    <string name="weekday_sun">日</string>
+    <string name="weekday_mon">一</string>
+    <string name="weekday_tue">二</string>
+    <string name="weekday_wed">三</string>
+    <string name="weekday_thu">四</string>
+    <string name="weekday_fri">五</string>
+    <string name="weekday_sat">六</string>
+
+    <!-- 典藏與提問 -->
+    <string name="archive_eyebrow">夜色引導</string>
+    <string name="archive_title">靈感提問與珍藏</string>
+    <string name="archive_prompts_section">夜間反思提問</string>
+    <string name="archive_bookmarked_section">已收藏的日誌（%1$d）</string>
+    <string name="archive_empty_bookmarks_title">尚未收藏任何日誌</string>
+    <string name="archive_empty_bookmarks_body">點擊任一篇日誌上的書籤圖示，將重要的思緒珍藏於此。</string>
+    <string name="action_write_from_prompt">依此靈感書寫</string>
+
+    <string name="prompt_cat_stillness">夜色沉澱</string>
+    <string name="prompt_text_stillness">今天哪一個安靜的瞬間讓你感到格外踏實？是什麼讓它留在你的心裡？</string>
+    <string name="prompt_cat_release">釋放與歇息</string>
+    <string name="prompt_text_release">此刻心頭有哪些思緒或重擔，是你在入睡前可以輕輕放下的？</string>
+    <string name="prompt_cat_gratitude">感恩片刻</string>
+    <string name="prompt_text_gratitude">寫下今天三個看似平凡的小細節，如果明天就消失了，你會特別想念它們。</string>
+    <string name="prompt_cat_clarity">自我對話</string>
+    <string name="prompt_text_clarity">如果今晚的你能給明早的自己一句建議，你會想留下什麼樣的提醒？</string>
+    <string name="prompt_cat_spark">微光與喜悅</string>
+    <string name="prompt_text_spark">今天什麼時候讓你覺得最自在、最貼近真實的自己？</string>
+
+    <!-- 編輯器與閱讀頁 -->
+    <string name="editor_title_placeholder">為這段思緒下一個標題…</string>
+    <string name="editor_body_placeholder">今晚有哪些思緒正在心頭流轉？</string>
+    <string name="editor_tag_placeholder">新增標籤（例如：澄澈）</string>
+    <string name="editor_mood_prompt">此刻的心情是什麼？</string>
+    <string name="editor_tags_label">標籤（%1$d/10）</string>
+    <string name="editor_word_char_count">%1$d 字  •  %2$d 字元</string>
+    <string name="detail_unavailable">找不到此篇日誌。</string>
+    <string name="tag_night_walk">夜行</string>
+    <string name="tag_gratitude">感恩</string>
+    <string name="tag_clarity">澄澈</string>
+    <string name="tag_rest">休憩</string>
+    <string name="tag_dreams">夢境</string>
+    <string name="tag_focus">專注</string>
+    <string name="action_save">儲存</string>
+    <string name="action_edit">編輯</string>
+    <string name="action_delete">刪除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_sign_out">登出</string>
+    <string name="action_welcome">返回歡迎頁</string>
+    <string name="action_close">關閉</string>
+    <string name="delete_dialog_title">確定要刪除這篇日誌嗎？</string>
+    <string name="delete_dialog_body">這段記錄將會從你的日誌典藏中永久移除。</string>
+
+    <!-- 設定與帳號 -->
+    <string name="settings_eyebrow">個人化偏好</string>
+    <string name="settings_title">設定</string>
+    <string name="settings_language_title">顯示語言</string>
+    <string name="settings_language_subtitle">選擇應用程式的介面語言</string>
+    <string name="lang_system">跟隨系統</string>
+    <string name="lang_system_desc">依照裝置目前的語言設定顯示</string>
+    <string name="lang_english">English</string>
+    <string name="lang_english_desc">切換為英文介面</string>
+    <string name="lang_zh_tw">繁體中文</string>
+    <string name="lang_zh_tw_desc">切換為繁體中文介面</string>
+    <string name="settings_account_title">帳號與儲存空間</string>
+    <string name="settings_local_desc">日誌目前僅私密儲存在此裝置。你隨時可以登入 Google 帳號以切換至雲端同步。</string>
+    <string name="settings_cloud_desc">已私密同步至你的個人 Google 帳號。</string>
+    <string name="settings_cadence_title">晚間反思節奏</string>
+    <string name="settings_cadence_subtitle">在日誌中顯示每日連續書寫提示</string>
+    <string name="settings_stats_entries">日誌篇數</string>
+    <string name="settings_stats_best_streak">最佳連續</string>
+    <string name="settings_ai_title">AI 總結與回顧</string>
+    <string name="settings_ai_subtitle">產生期間日誌摘要、情緒脈絡洞察與單篇反思提問</string>
+
+    <!-- AI 總結與回顧 -->
+    <string name="ai_review_eyebrow">AI 智慧回顧</string>
+    <string name="ai_review_title">日誌總結與回顧</string>
+    <string name="ai_review_subtitle">為你的日誌梳理核心脈絡、情緒轉折與給未來自己的提醒。</string>
+    <string name="ai_scope_7d">近 7 天</string>
+    <string name="ai_scope_30d">近 30 天</string>
+    <string name="ai_scope_all">全部日誌</string>
+    <string name="ai_generate_review">生成 AI 回顧</string>
+    <string name="ai_regenerate_review">重新整理回顧</string>
+    <string name="ai_generating_review">正在閱讀並整理你的思緒…</string>
+    <string name="ai_no_entries_in_scope">此期間內至少寫下 1 篇日誌後即可生成 AI 回顧。</string>
+    <string name="ai_based_on_entries">根據 %1$d 篇日誌整理</string>
+    <string name="ai_based_on_one_entry">根據 1 篇日誌整理</string>
+    <string name="ai_section_summary">期間總結</string>
+    <string name="ai_section_emotional_pattern">情緒脈絡</string>
+    <string name="ai_section_themes">關鍵主題</string>
+    <string name="ai_section_looking_ahead">給接下來的小語</string>
+    <string name="ai_entry_reflection_title">AI 單篇回顧與摘要</string>
+    <string name="ai_entry_reflection_subtitle">提煉這篇日誌的核心想法與一個溫柔的延伸提問。</string>
+    <string name="ai_entry_reflect_button">生成單篇回顧</string>
+    <string name="ai_entry_refresh_button">重新生成回顧</string>
+    <string name="ai_entry_tone_label">情緒基調</string>
+    <string name="ai_entry_question_label">延伸自我提問</string>
+    <string name="ai_error_timeout">AI 回顧生成逾時，請稍後再試。</string>
+    <string name="ai_error_empty">AI 未傳回有效內容，請再試一次。</string>
+    <string name="ai_error_high_demand">目前 AI 服務流量較高，請稍候片刻再試一次。</string>
+    <string name="ai_error_generic">目前無法生成 AI 回顧。</string>
+
+    <!-- 操作回饋 -->
+    <string name="feedback_title_required">請先輸入標題再儲存日誌。</string>
+    <string name="feedback_title_too_long">標題不可超過 160 個字元。</string>
+    <string name="feedback_content_required">請寫下一些想法後再儲存。</string>
+    <string name="feedback_content_too_long">內文不可超過 20,000 個字元。</string>
+    <string name="feedback_entry_saved">已儲存至你的日誌。</string>
+    <string name="feedback_entry_updated">已儲存變更。</string>
+    <string name="feedback_entry_deleted">已刪除日誌。</string>
+    <string name="feedback_save_failed">無法儲存日誌。</string>
+    <string name="feedback_update_failed">無法更新日誌。</string>
+    <string name="feedback_bookmark_failed">無法更新收藏狀態。</string>
+    <string name="feedback_delete_failed">無法刪除日誌。</string>
+    <string name="feedback_pref_failed">無法更新偏好設定。</string>
+
+    <!-- 無障礙說明 -->
+    <string name="cd_sanctuary_illustration">月光窗邊的夜間書寫書桌插畫</string>
+    <string name="cd_account_profile">開啟帳號與個人設定</string>
+    <string name="cd_back">返回上一頁</string>
+    <string name="cd_bookmark_toggle">切換收藏</string>
+    <string name="cd_clear_search">清除搜尋</string>
+    <string name="cd_previous_month">上個月</string>
+    <string name="cd_next_month">下個月</string>
+    <string name="cd_add_tag">新增標籤</string>
+    <string name="cd_delete_entry">刪除日誌</string>
+    <string name="cd_remove_tag">移除標籤 %1$s</string>
+</resources>
