@@ -336,22 +336,42 @@ fun SettingsScreen(
                                 onClick = {}
                             )
                             Column(modifier = Modifier.weight(1f)) {
-                                Text(
-                                    text = displayName,
-                                    style = MaterialTheme.typography.titleSmall,
-                                    color = MaterialTheme.colorScheme.onSurface
-                                )
-                                if (isLocalMode) {
+                                if (displayName.isNotBlank()) {
+                                    Text(
+                                        text = displayName,
+                                        style = MaterialTheme.typography.titleSmall,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                    if (isLocalMode) {
+                                        Text(
+                                            text = stringResource(R.string.local_mode_badge),
+                                            style = MaterialTheme.typography.labelMedium,
+                                            color = MaterialTheme.colorScheme.tertiary
+                                        )
+                                    } else if (!email.isNullOrBlank()) {
+                                        Text(
+                                            text = email,
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                    }
+                                } else if (isLocalMode) {
                                     Text(
                                         text = stringResource(R.string.local_mode_badge),
-                                        style = MaterialTheme.typography.labelMedium,
+                                        style = MaterialTheme.typography.titleSmall,
                                         color = MaterialTheme.colorScheme.tertiary
                                     )
                                 } else if (!email.isNullOrBlank()) {
                                     Text(
                                         text = email,
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        style = MaterialTheme.typography.titleSmall,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                } else {
+                                    Text(
+                                        text = stringResource(R.string.app_name),
+                                        style = MaterialTheme.typography.titleSmall,
+                                        color = MaterialTheme.colorScheme.onSurface
                                     )
                                 }
                             }

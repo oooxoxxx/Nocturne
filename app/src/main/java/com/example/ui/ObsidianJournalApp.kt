@@ -313,8 +313,7 @@ private fun JournalWorkspaceHost(
     val aiEmptyMsg = stringResource(R.string.ai_error_empty)
     val aiHighDemandMsg = stringResource(R.string.ai_error_high_demand)
     val aiGenericMsg = stringResource(R.string.ai_error_generic)
-    val resolvedDisplayName = viewModel.userDisplayName?.takeIf { it.isNotBlank() }
-        ?: stringResource(R.string.obsidian_writer_default)
+    val resolvedDisplayName = viewModel.userDisplayName?.trim()?.takeIf { it.isNotBlank() }.orEmpty()
 
     val feedback = actionFeedback
     val feedbackBaseText = feedback?.let { stringResource(it.messageRes) }

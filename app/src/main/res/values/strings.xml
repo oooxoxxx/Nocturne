@@ -1,6 +1,5 @@
 <resources>
     <string name="app_name">Nocturne</string>
-    <string name="obsidian_writer_default">Night Writer</string>
 
     <!-- Navigation -->
     <string name="nav_journal">Journal</string>

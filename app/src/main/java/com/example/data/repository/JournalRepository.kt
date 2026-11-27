@@ -72,8 +72,11 @@ class JournalRepository(
             check(uid == user.uid) { "Signed-in user mismatch." }
             val docRef = db.collection("users").document(uid)
             val existing = docRef.get().await()
-            val safeName = (user.displayName?.takeIf { it.isNotBlank() } ?: "Night Writer")
-                .take(80)
+            val safeName = (
+                user.displayName?.takeIf { it.isNotBlank() }
+                    ?: user.email?.substringBefore("@")?.takeIf { it.isNotBlank() }
+                    ?: "Nocturne"
+            ).take(80)
             val safePhoto = user.photoUrl?.toString()?.takeIf { it.isNotBlank() }?.take(500)
 
             if (!existing.exists()) {

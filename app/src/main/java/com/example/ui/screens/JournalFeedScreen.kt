@@ -92,8 +92,7 @@ fun JournalFeedScreen(
     onOpenAiReview: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val fallbackName = stringResource(R.string.obsidian_writer_default)
-    val firstName = displayName.trim().split(" ").firstOrNull()?.takeIf { it.isNotBlank() } ?: fallbackName
+    val firstName = displayName.trim().split(" ").firstOrNull()?.takeIf { it.isNotBlank() }
     val hasActiveFilter = searchQuery.isNotBlank() ||
         selectedMood != null ||
         bookmarkedOnly ||
@@ -145,8 +144,13 @@ fun JournalFeedScreen(
                             )
                             Spacer(modifier = Modifier.height(4.dp))
                             val greetingText = stringResource(DateUtils.greetingResForHour())
+                            val headerGreeting = if (firstName != null) {
+                                stringResource(R.string.greeting_format, greetingText, firstName)
+                            } else {
+                                greetingText
+                            }
                             Text(
-                                text = stringResource(R.string.greeting_format, greetingText, firstName),
+                                text = headerGreeting,
                                 style = MaterialTheme.typography.headlineMedium,
                                 color = MaterialTheme.colorScheme.onSurface
                             )
